@@ -7,4 +7,4 @@ The core function of the package is **asBiomonitor**, that performs the merge be
 + the actual version of biomonitoR heavily rely on the [freshwaterecology.info](http://www.freshwaterecology.info) database, used to build the reference database;
 + at first **asBiomonitor** compare the taxalist provided by the user with the one present in the default reference dataset. Correct names are suggested in case the user' taxalist contains wrong names.
 + **ATTENTION!!!** asBiomonitor does not check for synonyms! If suggested names does not satisfy your expectation you have to edit the data.frame by hand or to provide a custom reference database to add (or replace) to the default reference database.
-+ _Hydracarina_, _Hydracnidia_ and _Acariformes_ are replaced by default with Trombidiformes. 
++ _Hydracarina_, _Hydracnidia_ and _Acariformes_ are replaced by default with _Trombidiformes_. 
